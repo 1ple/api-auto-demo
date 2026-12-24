@@ -1,0 +1,7 @@
+post_ids:
+  - id: 1
+    expect_status: 200
+  - id: 2
+    expect_status: 200
+  - id: 99999
+    expect_status: 404
