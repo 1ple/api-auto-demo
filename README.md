@@ -42,3 +42,5 @@
 - **断言依据是接口的实际契约**：jsonplaceholder 的 POST 不校验必填字段，
   空 body 返回 201；异常用例按实际行为断言，并在注释中标注“生产环境通常
   应返回 400/422”，明确 mock 与真实系统的差异。
+  
+  ![pytest](https://github.com/1ple/api-auto-demo/actions/workflows/pytest.yml/badge.svg)
