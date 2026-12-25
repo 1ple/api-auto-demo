@@ -1,3 +1,6 @@
 .venv/
 .pytest_cache/
-**/__pycache__
+__pycache__/
+**.pyc
+tests/__pycache__/test_posts.cpython-312-pytest-9.2.0.pyc
+__pycache__/conftest.cpython-312-pytest-9.2.0.pyc
