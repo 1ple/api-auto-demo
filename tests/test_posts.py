@@ -6,7 +6,6 @@ import pytest
 import yaml
 from pathlib import Path
 
-BASE_URL = "https://jsonplaceholder.typicode.com"
 DATA = yaml.safe_load(
     (Path(__file__).parent.parent / "data" / "posts.yaml").read_text(encoding="utf-8")
 )
