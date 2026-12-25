@@ -11,7 +11,7 @@ def test_get_invalid_format_returns_404(api_session):
     response = api_session.get("/posts/abc")
     assert response.status_code == 404
 
-def test_creat_post_with_empty_body(api_session):
+def test_create_post_with_empty_body(api_session):
     response = api_session.post("/posts", json={})
     assert response.status_code == 201
     data = response.json()
